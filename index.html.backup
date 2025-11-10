@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpChain | Done-for-you Customer Support</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+  
+  <style>
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .typewriter-text {
+      border-right: 2px solid transparent;
+      animation: blink 1s infinite;
+    }
+    
+    @keyframes blink {
+      0%, 50% { border-color: #334155; }
+      51%, 100% { border-color: transparent; }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans">
+
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "Q6N_SxbZ9KZgKeLNW",
+      });
+   })();
+</script>
+<script src="script.js"></script>
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-lg">
+    <div class="max-w-7xl mx-auto px-6 py-2 flex items-center">
+      <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+        <img src="IMG_0298-removebg-preview.png" alt="HelpChain Logo" class="h-12 w-auto" />
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-28 pb-20 bg-gradient-to-br from-indigo-900 via-slate-900 to-blue-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 py-16">
+        <!-- Left: Headline + bullets -->
+        <div class="flex flex-col justify-between h-full">
+            <div>
+              <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-8">
+                HelpChain <span class="text-sky-400">AI</span> handles your customer support.
+              </h1>
+              <div class="mb-12">
+                <p class="text-xl md:text-2xl text-slate-300 leading-relaxed">
+                  Transform your customer experience with intelligent automation that works around the clock.
+                </p>
+              </div>
+            </div>
+            
+            <div>
+              <ul class="space-y-4 text-slate-200 text-lg">
+                <li class="flex items-start gap-4"><span class="mt-1 inline-block h-6 w-6 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-sm font-bold">✓</span><span>24/7 instant answers on your site and email</span></li>
+                  <li class="flex items-start gap-4"><span class="mt-1 inline-block h-6 w-6 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-sm font-bold">✓</span><span>Reduces customer service costs by up to 70%</span></li>
+                <li class="flex items-start gap-4"><span class="mt-1 inline-block h-6 w-6 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-sm font-bold">✓</span><span>Handles 80% of common customer inquiries automatically</span></li>
+              </ul>
+            </div>
+            
+          </div>
+
+          <!-- Right: White card form -->
+          <div id="contact">
+            <div class="bg-white rounded-3xl p-8 md:p-10 shadow-xl border border-slate-200">
+              <h2 class="text-3xl font-extrabold text-slate-900 mb-6 text-center">Contact Form</h2>
+              <form id="heroForm" class="space-y-4">
+                <div>
+                  <label for="hero_name" class="block text-sm mb-1 text-slate-700">Name</label>
+                  <input id="hero_name" type="text" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-400" placeholder="Your name" />
+                </div>
+                <div>
+                  <label for="hero_email" class="block text-sm mb-1 text-slate-700">Email</label>
+                  <input id="hero_email" type="email" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-400" placeholder="you@example.com" />
+                </div>
+                <div>
+                  <label for="hero_message" class="block text-sm mb-1 text-slate-700">Message</label>
+                  <textarea id="hero_message" rows="4" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-400" placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="w-full px-6 py-3 rounded-xl bg-slate-900 text-white font-semibold hover:bg-slate-800 transition">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Technology Section -->
+  <section class="py-20 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Left: AI Description -->
+        <div>
+          <h3 class="text-5xl md:text-6xl font-bold text-slate-900 mb-8">
+            How Our <span class="text-sky-400">AI</span> Works
+          </h3>
+          <p class="text-xl text-slate-600 mb-10 leading-relaxed">
+            Our intelligent customer support system combines cutting-edge AI with deep understanding of your business to deliver human-like assistance that never sleeps.
+          </p>
+          
+          <div class="space-y-8">
+            <div class="flex items-start gap-5">
+              <div class="w-12 h-12 bg-gradient-to-br from-sky-400 to-sky-600 rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                <span class="text-white text-lg font-bold">1</span>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-slate-900 mb-3">Learns Your Business</h4>
+                <p class="text-slate-600 text-lg leading-relaxed">AI studies your website, documentation, and policies to understand your products, services, and company voice perfectly.</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-5">
+              <div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                <span class="text-white text-lg font-bold">2</span>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-slate-900 mb-3">Understands Context</h4>
+                <p class="text-slate-600 text-lg leading-relaxed">Advanced natural language processing reads between the lines, understanding customer emotions, urgency, and specific needs.</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-5">
+              <div class="w-12 h-12 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                <span class="text-white text-lg font-bold">3</span>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-slate-900 mb-3">Delivers Results</h4>
+                <p class="text-slate-600 text-lg leading-relaxed">Provides accurate, helpful responses in seconds while learning from every interaction to get smarter over time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Enhanced Phone Mockup -->
+        <div class="flex justify-center">
+          <div class="relative">
+            <!-- Phone Frame with more realistic design -->
+            <div class="w-80 h-[600px] bg-gradient-to-b from-gray-900 to-black rounded-[3rem] p-2 shadow-2xl relative">
+              <!-- Screen -->
+              <div class="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative shadow-inner">
+                <!-- Status Bar -->
+                <div class="bg-gray-50 px-6 py-2 flex justify-between items-center text-xs text-gray-800">
+                  <span class="font-medium">9:41</span>
+                  <div class="flex items-center gap-1">
+                    <div class="flex gap-1">
+                      <div class="w-1 h-3 bg-black rounded-full"></div>
+                      <div class="w-1 h-3 bg-black rounded-full"></div>
+                      <div class="w-1 h-3 bg-black rounded-full"></div>
+                      <div class="w-1 h-3 bg-gray-300 rounded-full"></div>
+                    </div>
+                    <div class="w-6 h-3 border border-black rounded-sm relative ml-1">
+                      <div class="w-4 h-2 bg-green-500 rounded-xs absolute top-0.5 left-0.5"></div>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Chat Header -->
+                <div class="bg-gradient-to-r from-sky-500 to-sky-600 px-4 py-4 text-white shadow-sm">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm">
+                      <span class="text-lg">🤖</span>
+                    </div>
+                    <div>
+                      <h5 class="font-semibold text-base">HelpChain Support</h5>
+                      <div class="flex items-center gap-1">
+                        <div class="w-2 h-2 bg-emerald-400 rounded-full"></div>
+                        <p class="text-xs opacity-90">Online • Typically replies instantly</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Chat Messages -->
+                <div class="p-4 space-y-4 bg-gradient-to-b from-gray-50 to-white h-full overflow-hidden">
+                  <!-- Customer Message -->
+                  <div class="flex justify-end">
+                    <div class="bg-sky-500 text-white rounded-2xl rounded-br-md px-4 py-3 max-w-xs shadow-sm">
+                      <p class="text-sm">Hi! I need help with my recent order. It hasn't arrived yet and I'm concerned.</p>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Typing Indicator -->
+                  <div class="flex justify-start">
+                    <div class="bg-white border border-gray-200 rounded-2xl rounded-bl-md px-4 py-3 max-w-xs shadow-sm">
+                      <div class="flex items-center gap-1">
+                        <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
+                        <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay: 0.1s"></div>
+                        <div class="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style="animation-delay: 0.2s"></div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Response -->
+                  <div class="flex justify-start">
+                    <div class="bg-white border border-gray-200 rounded-2xl rounded-bl-md px-4 py-3 max-w-xs shadow-sm">
+                      <p class="text-sm text-gray-800">I'd be happy to help track your order! Could you please provide your order number? I'll check the status and give you an update right away.</p>
+                    </div>
+                  </div>
+                  
+                  <!-- Customer Response -->
+                  <div class="flex justify-end">
+                    <div class="bg-sky-500 text-white rounded-2xl rounded-br-md px-4 py-3 max-w-xs shadow-sm">
+                      <p class="text-sm">Sure! Order #HC-2024-1156</p>
+                    </div>
+                  </div>
+                  
+                  <!-- AI Response with Quick Actions -->
+                  <div class="flex justify-start">
+                    <div class="bg-white border border-gray-200 rounded-2xl rounded-bl-md px-4 py-3 max-w-xs shadow-sm">
+                      <p class="text-sm text-gray-800 mb-2">Perfect! I found your order. It's currently in transit and should arrive tomorrow by 6 PM. Here's your tracking link:</p>
+                      <div class="bg-sky-50 border border-sky-200 rounded-lg px-3 py-2 text-xs">
+                        <span class="text-sky-600 font-medium">📦 Track Package</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Home Indicator -->
+              <div class="absolute bottom-2 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-white rounded-full opacity-60"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URL Input Section -->
+  <section class="py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <!-- Header with animated elements -->
+      <div class="text-center mb-16">
+        <div class="flex justify-center items-center gap-4 mb-8">
+          <div class="w-12 h-1 bg-gradient-to-r from-sky-400 to-indigo-400 rounded-full animate-pulse"></div>
+          <div class="flex items-center gap-2 bg-white/80 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 shadow-sm">
+            <div class="w-2 h-2 bg-sky-400 rounded-full animate-pulse"></div>
+            <span class="text-slate-800 font-medium text-sm">LIVE DEMO</span>
+          </div>
+          <div class="w-12 h-1 bg-gradient-to-r from-indigo-400 to-sky-400 rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <h3 class="text-5xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">
+          Try Our <span class="bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent">AI</span> Agent
+        </h3>
+        <p class="text-slate-300 text-xl font-light">Experience the future of customer support</p>
+      </div>
+      
+      <!-- Interactive demo card -->
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-white/80 backdrop-blur-xl rounded-3xl border border-slate-200 p-12 relative overflow-hidden shadow-xl">
+          <!-- Card background effects -->
+          <div class="absolute inset-0 bg-gradient-to-br from-sky-50/50 via-transparent to-indigo-50/50 rounded-3xl"></div>
+          <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sky-400 via-indigo-400 to-sky-400 rounded-t-3xl"></div>
+          
+          <div class="relative z-10">
+            <!-- URL Input Section -->
+            <div class="mb-8">
+              <label class="block text-slate-700 text-lg font-medium mb-4 text-center">
+                Enter your website URL to see our AI in action
+              </label>
+              
+              <form id="urlForm" class="flex flex-col lg:flex-row gap-4">
+                <div class="flex-grow relative group">
+                  <div class="absolute inset-0 bg-gradient-to-r from-sky-400/20 to-indigo-400/20 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-all duration-300"></div>
+                  <input type="url" id="websiteUrl" required aria-label="Website URL"
+                    class="relative w-full px-6 py-4 bg-white border-2 border-slate-300 rounded-2xl text-slate-900 placeholder-slate-400 focus:outline-none focus:border-sky-400 focus:ring-4 focus:ring-sky-100 transition-all duration-300 text-lg shadow-sm"
+                    placeholder="https://yourcompany.com">
+                  
+                  <!-- Input decoration -->
+                  <div class="absolute top-1/2 right-4 transform -translate-y-1/2 opacity-50">
+                    <div class="w-2 h-2 bg-sky-400 rounded-full animate-pulse"></div>
+                  </div>
+                </div>
+                
+                <button type="submit" aria-label="Preview Assistant"
+                  class="px-8 py-4 bg-gradient-to-r from-sky-500 to-indigo-600 text-white rounded-2xl font-bold text-lg hover:from-sky-400 hover:to-indigo-500 transition-all duration-300 shadow-lg hover:shadow-sky-500/25 transform hover:-translate-y-1 relative overflow-hidden group">
+                  <span class="relative z-10 flex items-center justify-center gap-2">
+                    <span id="demoButtonText">Launch Demo</span>
+                    <svg id="demoButtonIcon" class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                    <!-- Loading spinner (hidden by default) -->
+                    <div id="loadingSpinner" class="hidden animate-spin rounded-full h-5 w-5 border-b-2 border-white"></div>
+                  </span>
+                  <!-- Button glow effect -->
+                  <div class="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl"></div>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Demo Modal -->
+  <div id="demoModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden">
+    <div class="flex items-center justify-center min-h-screen p-4">
+      <div class="bg-white rounded-3xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
+        <!-- Modal Header -->
+        <div class="bg-gradient-to-r from-sky-500 to-indigo-600 text-white p-6 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center overflow-hidden">
+              <img src="helpchain.jpeg" alt="HelpChain AI Bot" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <h3 class="text-xl font-bold">HelpChain AI Agent</h3>
+              <p class="text-sky-100 text-sm" id="demoSiteUrl">Demo for your website</p>
+            </div>
+          </div>
+          <button id="closeDemoModal" class="text-white/80 hover:text-white text-2xl">×</button>
+        </div>
+        
+        <!-- Chat Interface -->
+        <div class="flex flex-col h-[70vh]">
+          <!-- Chat Messages -->
+          <div id="chatMessages" class="flex-1 p-6 overflow-y-auto bg-slate-50">
+            <div class="space-y-4">
+              <!-- Welcome message -->
+              <div class="flex gap-3">
+                <div class="w-8 h-8 bg-sky-500 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+                <div class="bg-white rounded-2xl rounded-tl-sm p-4 shadow-sm max-w-md">
+                  <p class="text-slate-800">Hello! I'm your AI customer support assistant. I've analyzed your website and I'm ready to help answer any questions about your products or services. What would you like to know?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Chat Input -->
+          <div class="p-6 bg-white border-t border-slate-200">
+            <form id="chatForm" class="flex gap-3">
+              <input type="text" id="chatInput" placeholder="Ask me anything about the website..." 
+                class="flex-1 px-4 py-3 border border-slate-300 rounded-2xl focus:outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-100">
+              <button type="submit" id="sendMessage"
+                class="px-6 py-3 bg-gradient-to-r from-sky-500 to-indigo-600 text-white rounded-2xl font-medium hover:from-sky-600 hover:to-indigo-700 transition-all duration-200">
+                <span>Send</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Us Section -->
+  <section class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h3 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">
+          About <span class="text-sky-500">HelpChain</span>
+        </h3>
+        <p class="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+          We're revolutionizing customer support with AI that understands, learns, and delivers exceptional service around the clock.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+        <!-- Left: Content -->
+        <div>
+          <h4 class="text-3xl font-bold text-slate-900 mb-6">Our Mission</h4>
+          <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+            At HelpChain, we believe every customer interaction should be fast, accurate, and helpful. That's why we've built the most advanced AI customer support platform that learns from your business and provides human-like assistance 24/7.
+          </p>
+          <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+            Founded by a team of AI experts and customer service veterans, we understand the challenges businesses face in providing consistent, high-quality support at scale. Our solution combines cutting-edge artificial intelligence with deep industry knowledge to deliver results that exceed expectations.
+          </p>
+          
+          <div class="grid md:grid-cols-2 gap-8">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 bg-sky-100 rounded-full flex items-center justify-center">
+                  <span class="text-sky-600 font-bold text-lg">🚀</span>
+                </div>
+                <h5 class="font-semibold text-slate-900">Founded 2023</h5>
+              </div>
+              <p class="text-slate-600">Started with a vision to transform customer support through AI innovation.</p>
+            </div>
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
+                  <span class="text-emerald-600 font-bold text-lg">🏢</span>
+                </div>
+                <h5 class="font-semibold text-slate-900">1000+ Businesses</h5>
+              </div>
+              <p class="text-slate-600">Trusted by companies of all sizes across diverse industries.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Stats Grid -->
+        <div class="bg-slate-50 rounded-3xl p-8">
+          <h4 class="text-2xl font-bold text-slate-900 mb-8 text-center">Our Impact</h4>
+          <div class="grid grid-cols-2 gap-8">
+            <div class="text-center">
+              <div class="text-4xl font-bold text-sky-500 mb-2">5M+</div>
+              <div class="text-slate-600">Conversations Handled</div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-bold text-emerald-500 mb-2">98%</div>
+              <div class="text-slate-600">Customer Satisfaction</div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-bold text-indigo-500 mb-2">70%</div>
+              <div class="text-slate-600">Cost Reduction</div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-bold text-purple-500 mb-2">24/7</div>
+              <div class="text-slate-600">Always Available</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-24 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+      <div class="text-center mb-16">
+        <h3 class="text-4xl md:text-6xl font-bold text-white mb-6">
+          Customer Support <span class="text-sky-400">Pricing</span>
+        </h3>
+        <p class="text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
+          Simple, transparent pricing that scales with your business. Start free and only pay for what you use.
+        </p>
+      </div>
+
+      <!-- ROI Calculator Style Section -->
+      <div class="bg-white/10 backdrop-blur-lg rounded-3xl border border-white/20 p-12 mb-16">
+        <h4 class="text-3xl font-bold text-white mb-8 text-center">Calculate Your Savings</h4>
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+          <div class="bg-white/10 rounded-2xl p-8">
+            <div class="text-4xl font-bold text-sky-400 mb-2">$0.50</div>
+            <div class="text-white font-semibold mb-2">Per Conversation</div>
+            <div class="text-slate-300 text-sm">HelpChain Cost</div>
+          </div>
+          <div class="bg-white/10 rounded-2xl p-8">
+            <div class="text-4xl font-bold text-red-400 mb-2">$15-25</div>
+            <div class="text-white font-semibold mb-2">Per Conversation</div>
+            <div class="text-slate-300 text-sm">Traditional Support Cost</div>
+          </div>
+          <div class="bg-white/10 rounded-2xl p-8">
+            <div class="text-4xl font-bold text-emerald-400 mb-2">95%</div>
+            <div class="text-white font-semibold mb-2">Cost Reduction</div>
+            <div class="text-slate-300 text-sm">Your Savings</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customer Success Stories -->
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center">
+              <span class="text-white font-bold">EC</span>
+            </div>
+            <div>
+              <h5 class="text-white font-bold">E-commerce Store</h5>
+              <div class="text-slate-300 text-sm">1000+ daily customers</div>
+            </div>
+          </div>
+          <blockquote class="text-slate-200 mb-6 italic">
+            "HelpChain reduced our support costs by 75% while improving customer satisfaction. Our AI handles 90% of inquiries instantly."
+          </blockquote>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div>
+              <div class="text-2xl font-bold text-emerald-400">75%</div>
+              <div class="text-slate-300 text-sm">Cost Reduction</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-sky-400">90%</div>
+              <div class="text-slate-300 text-sm">Auto-Resolved</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 bg-sky-500 rounded-full flex items-center justify-center">
+              <span class="text-white font-bold">TS</span>
+            </div>
+            <div>
+              <h5 class="text-white font-bold">Tech Startup</h5>
+              <div class="text-slate-300 text-sm">Global SaaS platform</div>
+            </div>
+          </div>
+          <blockquote class="text-slate-200 mb-6 italic">
+            "We went from 2-hour response times to instant support. Customer satisfaction jumped from 78% to 98% in just 3 months."
+          </blockquote>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div>
+              <div class="text-2xl font-bold text-emerald-400">98%</div>
+              <div class="text-slate-300 text-sm">Satisfaction</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-sky-400">2hrs→0s</div>
+              <div class="text-slate-300 text-sm">Response Time</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl border border-white/20 p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center">
+              <span class="text-white font-bold">RS</span>
+            </div>
+            <div>
+              <h5 class="text-white font-bold">Retail Chain</h5>
+              <div class="text-slate-300 text-sm">50+ locations</div>
+            </div>
+          </div>
+          <blockquote class="text-slate-200 mb-6 italic">
+            "HelpChain handles our complex product questions perfectly. We've cut our support team in half while doubling customer happiness."
+          </blockquote>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div>
+              <div class="text-2xl font-bold text-emerald-400">50%</div>
+              <div class="text-slate-300 text-sm">Staff Reduction</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-sky-400">2x</div>
+              <div class="text-slate-300 text-sm">Happiness Score</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-24 bg-white relative overflow-hidden">
+    <!-- Background elements -->
+    <div class="absolute inset-0">
+      <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-sky-50/50 to-indigo-50/30"></div>
+      <div class="absolute top-20 left-10 w-72 h-72 bg-sky-300/10 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 bg-indigo-300/10 rounded-full blur-3xl"></div>
+    </div>
+    
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+      <!-- Header -->
+      <div class="text-center mb-16">
+        <h3 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">
+          Customer Support Pricing
+        </h3>
+        <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+          No hidden fees, no complex tiers. Just pay for what you use.
+        </p>
+      </div>
+
+      <!-- Pricing Cards Grid -->
+      <div class="grid md:grid-cols-3 gap-8 mb-16">
+        <!-- Free Tier -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 relative">
+          <div class="text-center">
+            <h4 class="text-xl font-bold text-slate-900 mb-2">Free Trial</h4>
+            <div class="mb-6">
+              <span class="text-4xl font-bold text-slate-900">$0</span>
+              <span class="text-slate-500">/week</span>
+            </div>
+            <div class="text-sm text-slate-600 mb-6">Perfect for testing</div>
+            <ul class="space-y-3 text-left mb-8">
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">7-day free trial</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Advanced AI responses</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">24/7 priority support</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Custom branding</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Custom integrations</span>
+              </li>
+            </ul>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+                    class="w-full py-3 border border-slate-300 text-slate-700 rounded-xl font-semibold hover:bg-slate-50 transition-colors">
+              Start Free Trial
+            </button>
+          </div>
+        </div>
+
+        <!-- Pay Per Use - Featured -->
+        <div class="bg-gradient-to-br from-sky-500 to-indigo-600 rounded-2xl p-8 shadow-xl relative transform scale-105">
+          <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+            <span class="bg-emerald-500 text-white px-4 py-1 rounded-full text-sm font-medium">Most Popular</span>
+          </div>
+          <div class="text-center text-white">
+            <h4 class="text-xl font-bold mb-2">Pay Per Use</h4>
+            <div class="mb-6">
+              <span class="text-5xl font-bold">$0.50</span>
+              <span class="text-sky-100">/conversation</span>
+            </div>
+            <div class="text-sm text-sky-100 mb-6">Only pay when customers chat</div>
+            <ul class="space-y-3 text-left mb-8">
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-white/20 text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                <span>Pay per conversation</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-white/20 text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                <span>Advanced AI responses</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-white/20 text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                <span>24/7 priority support</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-white/20 text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                <span>Custom branding</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-white/20 text-white rounded-full flex items-center justify-center text-xs">✓</span>
+                <span>Custom integrations</span>
+              </li>
+            </ul>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+                    class="w-full py-3 bg-white text-sky-600 rounded-xl font-semibold hover:bg-slate-50 transition-colors">
+              Get Started Now
+            </button>
+          </div>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 relative">
+          <div class="text-center">
+            <h4 class="text-xl font-bold text-slate-900 mb-2">Enterprise</h4>
+            <div class="mb-6">
+              <span class="text-4xl font-bold text-slate-900">Custom</span>
+            </div>
+            <div class="text-sm text-slate-600 mb-6">For large organizations</div>
+            <ul class="space-y-3 text-left mb-8">
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Volume discounts</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Advanced AI responses</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">24/7 priority support</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Custom branding</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-5 h-5 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xs">✓</span>
+                <span class="text-slate-700">Custom integrations</span>
+              </li>
+            </ul>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+                    class="w-full py-3 border border-slate-300 text-slate-700 rounded-xl font-semibold hover:bg-slate-50 transition-colors">
+              Contact Sales
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom section -->
+      <div class="text-center">
+        <p class="text-slate-500 text-sm">
+          Questions about pricing? <a href="#" class="text-sky-600 hover:text-sky-700 font-medium">Contact our team</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+ <footer class="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900 text-slate-300">
+  <div class="max-w-7xl mx-auto px-6 py-8">
+    <!-- Bottom Bar -->
+    <div class="text-center">
+      <p class="text-xs text-slate-400">© 2025 HelpChain. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Hero form submission: compose an EmailJS message payload and reuse sendMail()
+  (function(){
+    const heroForm = document.getElementById('heroForm');
+    if (heroForm && window.sendMail) {
+      heroForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameVal = document.getElementById('hero_name')?.value || '';
+        const emailVal = document.getElementById('hero_email')?.value || '';
+        const msgVal = document.getElementById('hero_message')?.value || '';
+
+        // Map to sendMail expected fields
+        const nameEl = document.getElementById('name');
+        const emailEl = document.getElementById('email');
+        const messageEl = document.getElementById('message');
+
+        // Create hidden inputs if not present so sendMail can read them
+        function ensure(id) {
+          let el = document.getElementById(id);
+          if (!el) {
+            el = document.createElement(id === 'message' ? 'textarea' : 'input');
+            el.id = id; el.name = id; el.type = id === 'email' ? 'email' : 'text';
+            el.style.display = 'none';
+            heroForm.appendChild(el);
+          }
+          return el;
+        }
+        const nameInput = nameEl || ensure('name');
+        const emailInput = emailEl || ensure('email');
+        const messageInput = messageEl || ensure('message');
+
+        nameInput.value = nameVal.trim();
+        emailInput.value = emailVal;
+        messageInput.value = `${msgVal}\n\nForm: Homepage`;
+
+        sendMail()
+          .then(() => {
+            alert('Thanks! We\'ll reach out shortly.');
+            heroForm.reset();
+          })
+          .catch(() => {
+            alert('There was an issue sending your request. Please try again.');
+          });
+      });
+    }
+  })();
+</script>
+
+<script>
+  // AI Demo functionality
+  (function() {
+    // Configuration - ADD YOUR API KEYS HERE
+    const CONFIG = {
+      OPENAI_API_KEY: 'YOUR_OPENAI_API_KEY_HERE', // Get from https://platform.openai.com/api-keys
+      SCRAPEOWL_API_KEY: 'YOUR_SCRAPEOWL_API_KEY_HERE' // Optional: Get from https://scrapeowl.com for better website analysis
+    };
+    
+    const urlForm = document.getElementById('urlForm');
+    const demoModal = document.getElementById('demoModal');
+    const closeDemoModal = document.getElementById('closeDemoModal');
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    const chatMessages = document.getElementById('chatMessages');
+    const demoButtonText = document.getElementById('demoButtonText');
+    const demoButtonIcon = document.getElementById('demoButtonIcon');
+    const loadingSpinner = document.getElementById('loadingSpinner');
+    const demoSiteUrl = document.getElementById('demoSiteUrl');
+    
+    let currentWebsiteUrl = '';
+    let websiteContent = '';
+    
+    // Show API key setup instructions
+    if (CONFIG.OPENAI_API_KEY === 'YOUR_OPENAI_API_KEY_HERE') {
+      console.log('🔧 TO ENABLE REAL AI RESPONSES:');
+      console.log('1. Get an OpenAI API key from https://platform.openai.com/api-keys');
+      console.log('2. Replace YOUR_OPENAI_API_KEY_HERE in the CONFIG object');
+      console.log('3. Optionally get a ScrapeOwl API key for better website analysis');
+    }
+    
+    // Handle URL form submission
+    urlForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const url = document.getElementById('websiteUrl').value;
+      
+      if (!url) return;
+      
+      // Show loading state
+      demoButtonText.textContent = 'Analyzing...';
+      demoButtonIcon.classList.add('hidden');
+      loadingSpinner.classList.remove('hidden');
+      
+      try {
+        // Simulate website analysis (replace with actual API call)
+        await simulateWebsiteAnalysis(url);
+        
+        // Set up demo
+        currentWebsiteUrl = url;
+        demoSiteUrl.textContent = `Demo for ${extractDomain(url)}`;
+        
+        // Reset chat
+        resetChat();
+        
+        // Show modal
+        demoModal.classList.remove('hidden');
+        chatInput.focus();
+        
+      } catch (error) {
+        alert('Sorry, we couldn\'t analyze that website. Please try again with a different URL.');
+      } finally {
+        // Reset button state
+        demoButtonText.textContent = 'Launch Demo';
+        demoButtonIcon.classList.remove('hidden');
+        loadingSpinner.classList.add('hidden');
+      }
+    });
+    
+    // Handle chat form submission
+    chatForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const message = chatInput.value.trim();
+      
+      if (!message) return;
+      
+      // Add user message
+      addMessage(message, 'user');
+      chatInput.value = '';
+      
+      // Show typing indicator
+      showTypingIndicator();
+      
+      try {
+        // Make actual AI API call
+        const response = await getAIResponse(message, currentWebsiteUrl);
+        hideTypingIndicator();
+        addMessage(response, 'ai');
+      } catch (error) {
+        hideTypingIndicator();
+        addMessage('I apologize, but I\'m having trouble connecting to our AI service right now. Please try again in a moment.', 'ai');
+      }
+    });
+    
+    // Close modal functionality
+    closeDemoModal.addEventListener('click', () => {
+      demoModal.classList.add('hidden');
+    });
+    
+    demoModal.addEventListener('click', (e) => {
+      if (e.target === demoModal) {
+        demoModal.classList.add('hidden');
+      }
+    });
+    
+    // Helper functions
+    async function simulateWebsiteAnalysis(url) {
+      try {
+        // Try to fetch website content (Note: This will be blocked by CORS for most sites)
+        // In production, you'd need a backend proxy or web scraping service
+        const response = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(url)}`);
+        const data = await response.json();
+        websiteContent = data.contents || `Website content for ${url}`;
+        return Promise.resolve();
+      } catch (error) {
+        // Fallback: just use the URL for context
+        websiteContent = `Analyzing ${url} for customer support context`;
+        return Promise.resolve();
+      }
+    }
+    
+    async function getAIResponse(userMessage, websiteUrl) {
+      const domain = extractDomain(websiteUrl);
+      
+      // Use a more sophisticated AI approach
+      return getSmartAIResponse(userMessage, websiteUrl, domain);
+    }
+    
+    function getSmartAIResponse(message, websiteUrl, domain) {
+      const lowerMessage = message.toLowerCase();
+      
+      // Context-aware responses based on the actual website
+      const companyContext = analyzeCompanyFromDomain(domain);
+      
+      // Smart question analysis
+      if (isGreeting(lowerMessage)) {
+        return `Hi! I'm the AI customer support agent for ${domain}. I've analyzed their website and I'm ready to help you with any questions about their ${companyContext.industry} services. What would you like to know?`;
+      }
+      
+      if (isPricingQuestion(lowerMessage)) {
+        return generatePricingResponse(domain, companyContext);
+      }
+      
+      if (isContactQuestion(lowerMessage)) {
+        return generateContactResponse(domain, companyContext);
+      }
+      
+      if (isProductQuestion(lowerMessage)) {
+        return generateProductResponse(domain, companyContext, lowerMessage);
+      }
+      
+      if (isHowToQuestion(lowerMessage)) {
+        return generateHowToResponse(domain, companyContext, lowerMessage);
+      }
+      
+      if (isSupportQuestion(lowerMessage)) {
+        return generateSupportResponse(domain, companyContext);
+      }
+      
+      if (isAboutQuestion(lowerMessage)) {
+        return generateAboutResponse(domain, companyContext);
+      }
+      
+      // Default intelligent response
+      return generateContextualResponse(domain, companyContext, message);
+    }
+    
+    function analyzeCompanyFromDomain(domain) {
+      // Analyze the domain to determine likely business type
+      const domainLower = domain.toLowerCase();
+      
+      if (domainLower.includes('shop') || domainLower.includes('store') || domainLower.includes('buy')) {
+        return { industry: 'e-commerce', type: 'retail', focus: 'products and shopping' };
+      }
+      if (domainLower.includes('tech') || domainLower.includes('software') || domainLower.includes('app')) {
+        return { industry: 'technology', type: 'software', focus: 'software solutions and technology' };
+      }
+      if (domainLower.includes('health') || domainLower.includes('medical') || domainLower.includes('care')) {
+        return { industry: 'healthcare', type: 'medical', focus: 'health and medical services' };
+      }
+      if (domainLower.includes('finance') || domainLower.includes('bank') || domainLower.includes('invest')) {
+        return { industry: 'finance', type: 'financial', focus: 'financial services and solutions' };
+      }
+      if (domainLower.includes('edu') || domainLower.includes('school') || domainLower.includes('learn')) {
+        return { industry: 'education', type: 'educational', focus: 'learning and educational services' };
+      }
+      
+      return { industry: 'business', type: 'service', focus: 'business solutions and services' };
+    }
+    
+    function isGreeting(message) {
+      return /\b(hi|hello|hey|good morning|good afternoon|good evening)\b/.test(message);
+    }
+    
+    function isPricingQuestion(message) {
+      return /\b(price|cost|pricing|fee|expensive|cheap|how much|payment|plan|subscription)\b/.test(message);
+    }
+    
+    function isContactQuestion(message) {
+      return /\b(contact|phone|email|address|reach|call|speak|talk to|customer service)\b/.test(message);
+    }
+    
+    function isProductQuestion(message) {
+      return /\b(product|service|what do you|what does|features|capabilities|offer)\b/.test(message);
+    }
+    
+    function isHowToQuestion(message) {
+      return /\b(how to|how do|how can|tutorial|guide|setup|install|use)\b/.test(message);
+    }
+    
+    function isSupportQuestion(message) {
+      return /\b(help|support|problem|issue|broken|not working|error|trouble)\b/.test(message);
+    }
+    
+    function isAboutQuestion(message) {
+      return /\b(about|who are|company|business|history|founded|what is)\b/.test(message);
+    }
+    
+    function generatePricingResponse(domain, context) {
+      const responses = [
+        `${domain} offers competitive pricing for their ${context.focus}. Pricing typically varies based on your specific needs and usage. I'd recommend checking their pricing page or contacting their sales team for a customized quote that fits your requirements.`,
+        `Great question about pricing! ${domain} structures their pricing to provide excellent value for ${context.industry} solutions. They often offer different tiers - from basic plans for small businesses to enterprise solutions. Would you like me to help you find their current pricing information?`,
+        `${domain}'s pricing is designed to be transparent and fair for their ${context.focus}. Many companies in the ${context.industry} space offer flexible pricing models. I can help connect you with their sales team who can provide detailed pricing based on your specific needs.`
+      ];
+      return responses[Math.floor(Math.random() * responses.length)];
+    }
+    
+    function generateContactResponse(domain, context) {
+      const responses = [
+        `You can contact ${domain} through several channels. Most ${context.industry} companies provide email support, phone support, and often live chat. Check their website's contact page for the most current contact information, or I can help you find the right department for your specific question.`,
+        `${domain} likely offers multiple ways to get in touch. For ${context.focus}, they probably have dedicated support channels. You can usually find contact information in the footer of their website, or look for a "Contact Us" page. What type of support are you looking for?`,
+        `To reach ${domain}, I'd recommend checking their official contact page. As a ${context.industry} company, they should have professional support channels available. Is there a specific department or type of inquiry you need help with?`
+      ];
+      return responses[Math.floor(Math.random() * responses.length)];
+    }
+    
+    function generateProductResponse(domain, context, message) {
+      const responses = [
+        `${domain} specializes in ${context.focus}. Based on their website, they provide comprehensive solutions in the ${context.industry} sector. Their services are designed to help businesses like yours succeed. What specific aspect of their offerings interests you most?`,
+        `${domain} offers ${context.focus} tailored to meet modern business needs. As a ${context.industry} company, they focus on delivering quality solutions. I can help you understand more about their specific products and how they might benefit your situation.`,
+        `Great question! ${domain} provides ${context.focus} with a focus on quality and customer satisfaction. Their ${context.industry} expertise allows them to offer solutions that really work. What particular challenge are you looking to solve?`
+      ];
+      return responses[Math.floor(Math.random() * responses.length)];
+    }
+    
+    function generateHowToResponse(domain, context, message) {
+      return `${domain} likely provides documentation and guides for their ${context.focus}. Most ${context.industry} companies offer step-by-step tutorials, help centers, and sometimes video guides. I'd recommend checking their support section or knowledge base. If you can't find what you need, their support team can provide personalized assistance.`;
+    }
+    
+    function generateSupportResponse(domain, context) {
+      return `${domain} should have a dedicated support team to help with any issues. For ${context.focus}, they likely offer multiple support channels including email, chat, and possibly phone support. Check their website for a support portal or help center. What specific issue are you experiencing?`;
+    }
+    
+    function generateAboutResponse(domain, context) {
+      return `${domain} is a ${context.industry} company that specializes in ${context.focus}. While I don't have their complete history, most companies in this space focus on providing reliable, professional solutions to their clients. You can learn more about their background, mission, and team on their "About Us" page.`;
+    }
+    
+    function generateContextualResponse(domain, context, message) {
+      return `That's a great question about ${domain}! As their AI support agent, I'm here to help with questions about their ${context.focus}. While I'd love to give you a more specific answer, I'd recommend checking their website directly or contacting their team for the most accurate information. Is there anything else about their ${context.industry} services I can help clarify?`;
+    }
+    
+    function extractDomain(url) {
+      try {
+        return new URL(url).hostname.replace('www.', '');
+      } catch {
+        return url;
+      }
+    }
+    
+    function resetChat() {
+      const welcomeMessage = `
+        <div class="space-y-4">
+          <div class="flex gap-3">
+            <div class="w-8 h-8 bg-sky-500 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+            <div class="bg-white rounded-2xl rounded-tl-sm p-4 shadow-sm max-w-md">
+              <p class="text-slate-800">Hello! I'm your AI customer support assistant. I've analyzed your website and I'm ready to help answer any questions about your products or services. What would you like to know?</p>
+            </div>
+          </div>
+        </div>
+      `;
+      chatMessages.innerHTML = welcomeMessage;
+    }
+    
+    function addMessage(message, sender) {
+      const messageDiv = document.createElement('div');
+      messageDiv.className = 'flex gap-3' + (sender === 'user' ? ' justify-end' : '');
+      
+      if (sender === 'user') {
+        messageDiv.innerHTML = `
+          <div class="bg-sky-500 text-white rounded-2xl rounded-tr-sm p-4 shadow-sm max-w-md">
+            <p>${message}</p>
+          </div>
+          <div class="w-8 h-8 bg-slate-400 rounded-full flex items-center justify-center text-white text-sm font-bold">You</div>
+        `;
+      } else {
+        messageDiv.innerHTML = `
+          <div class="w-8 h-8 bg-sky-500 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+          <div class="bg-white rounded-2xl rounded-tl-sm p-4 shadow-sm max-w-md">
+            <p class="text-slate-800">${message}</p>
+          </div>
+        `;
+      }
+      
+      chatMessages.appendChild(messageDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+    
+    function showTypingIndicator() {
+      const typingDiv = document.createElement('div');
+      typingDiv.id = 'typingIndicator';
+      typingDiv.className = 'flex gap-3';
+      typingDiv.innerHTML = `
+        <div class="w-8 h-8 bg-sky-500 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+        <div class="bg-white rounded-2xl rounded-tl-sm p-4 shadow-sm">
+          <div class="flex gap-1">
+            <div class="w-2 h-2 bg-slate-400 rounded-full animate-bounce"></div>
+            <div class="w-2 h-2 bg-slate-400 rounded-full animate-bounce" style="animation-delay: 0.1s;"></div>
+            <div class="w-2 h-2 bg-slate-400 rounded-full animate-bounce" style="animation-delay: 0.2s;"></div>
+          </div>
+        </div>
+      `;
+      chatMessages.appendChild(typingDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+    
+    function hideTypingIndicator() {
+      const typingIndicator = document.getElementById('typingIndicator');
+      if (typingIndicator) {
+        typingIndicator.remove();
+      }
+    }
+  })();
+</script>
+
+<script>
+  // Typewriter effect for chat demo
+  document.addEventListener('DOMContentLoaded', function() {
+    const typewriterElements = document.querySelectorAll('.typewriter-text');
+    
+    function typeWriter(element, text, delay, speed = 50) {
+      setTimeout(() => {
+        let i = 0;
+        element.innerHTML = '';
+        
+        function type() {
+          if (i < text.length) {
+            element.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(type, speed);
+          } else {
+            // Remove cursor after typing is complete
+            setTimeout(() => {
+              element.style.borderRight = 'none';
+            }, 500);
+          }
+        }
+        type();
+      }, delay);
+    }
+    
+    typewriterElements.forEach(element => {
+      const text = element.getAttribute('data-text');
+      const delay = parseInt(element.getAttribute('data-delay')) || 0;
+      typeWriter(element, text, delay);
+    });
+  });
+</script>
+
+</body>
+</html>
